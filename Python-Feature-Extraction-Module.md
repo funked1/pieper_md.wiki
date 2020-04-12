@@ -1,0 +1,1 @@
+This page describes the architecture of the feature extraction module that will run on the Raspberry Pi unit after receiving a data packet from the acquisition module. 
